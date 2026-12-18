@@ -73,7 +73,7 @@ const HeroSection: React.FC = () => {
             </motion.div>
 
             <p className="mb-6 rounded-full border border-mint/25 bg-charcoal/80 px-4 py-2 text-sm leading-relaxed text-gray-200">
-              Named among Canada’s <span className="font-semibold text-mint">Top 100 AI Startups</span> · 2026
+              Named among Canada’s <a href="https://allinevent.ai/blogs/blog/2026-top-100?srsltid=AY6E962Pi2qg7ipkoXKyE_9IIX9z5c-Fldwos2x0ACxzNYfvhNioifLZ" target="_blank" rel="noopener noreferrer" className="font-semibold text-mint underline decoration-mint/40 underline-offset-4 hover:decoration-mint focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-mint">Top 100 AI Startups</a> · 2026
             </p>
 
             <motion.h1
