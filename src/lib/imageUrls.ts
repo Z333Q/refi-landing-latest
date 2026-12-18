@@ -22,7 +22,6 @@ export const imageUrls = {
 
   // Team images
   team: {
-    dan: '/blog-images/dan-refi-trading.jpg',
     zeshan: '/blog-images/zeshan-refi-trading.jpg',
   },
 
@@ -69,7 +68,6 @@ export function getImageUrl(localPath: string): string {
     '/logos/interactive-brokers-cropped.png': imageUrls.logos.interactiveBrokers,
     '/logos/Edmonton-Unlimited-Logo copy.webp': imageUrls.logos.edmontonUnlimited,
     '/logos/Edmonton-Unlimited-Logo.webp': imageUrls.logos.edmontonUnlimited,
-    '/blog-images/dan-refi-trading.jpg': imageUrls.team.dan,
     '/blog-images/zeshan-refi-trading.jpg': imageUrls.team.zeshan,
   };
 

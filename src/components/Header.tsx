@@ -25,7 +25,7 @@ const Header: React.FC = () => {
 
   useEffect(() => {
     if (location.pathname === '/') {
-      const sectionIds = ['how-it-works', 'technology', 'pricing', 'roadmap', 'team', 'faq'];
+      const sectionIds = ['how-it-works', 'technology', 'pricing', 'roadmap', 'faq'];
       return observeSections(sectionIds, setActiveSection);
     }
   }, [location.pathname]);
@@ -39,7 +39,6 @@ const Header: React.FC = () => {
     { title: t('nav.technology'), href: '#technology', sectionId: 'technology' },
     { title: t('nav.pricing'), href: '#pricing', sectionId: 'pricing' },
     { title: t('nav.roadmap'), href: '#roadmap', sectionId: 'roadmap' },
-    { title: t('nav.team'), href: '#team', sectionId: 'team' },
     { title: t('nav.faq'), href: '#faq', sectionId: 'faq' },
     { title: t('nav.blog'), href: '/blog', isRoute: true },
     { title: t('nav.analyzer'), href: '/analyzer/index.html', isExternal: true }

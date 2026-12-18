@@ -3,7 +3,6 @@ import { Routes, Route } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import Header from './components/Header';
 import HeroSection from './components/HeroSection';
-import AllInBanner from './components/AllInBanner';
 import BeatTheMachineSection from './components/BeatTheMachineSection';
 import Benchmarks from './components/Benchmarks';
 import HowItWorksSection from './components/HowItWorksSection';
@@ -14,7 +13,6 @@ import Regulatory from './components/Regulatory';
 import ActionModulesSection from './components/ActionModulesSection';
 import Pricing from './components/Pricing';
 import CompactRoadmapSection from './components/CompactRoadmapSection';
-import CompactTeamSection from './components/CompactTeamSection';
 import PartnerLogosSection from './components/PartnerLogosSection';
 import LatestInsightsSection from './components/LatestInsightsSection';
 import FaqSection from './components/FaqSection';
@@ -256,7 +254,6 @@ function App() {
           <Route path="/" element={
             <div id="main-content" role="main">
             <main>
-              <AllInBanner />
               <HeroSection />
               <Benchmarks />
               <HowItWorksSection />
@@ -269,7 +266,6 @@ function App() {
               <ActionModulesSection />
               <Pricing />
               <CompactRoadmapSection />
-              <CompactTeamSection />
               <LatestInsightsSection />
               <FaqSection />
               <FinalActionSection />

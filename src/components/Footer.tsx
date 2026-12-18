@@ -32,7 +32,6 @@ const Footer: React.FC = () => {
     {
       title: 'Company',
       links: [
-        { label: 'About Team', href: '#team' },
         { label: 'Careers', href: '/careers', route: true },
         { label: 'Partners', href: '/partners', route: true },
         { label: 'Contact', href: '#contact' },
