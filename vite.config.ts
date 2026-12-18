@@ -22,8 +22,12 @@ export default defineConfig({
       filter: /\.(js|mjs|json|css|html)$/i,
     }),
   ],
+  resolve: {
+    dedupe: ['react', 'react-dom'],
+  },
   optimizeDeps: {
-    include: ['react', 'react-dom', 'react-router-dom', '@supabase/supabase-js', 'lucide-react']
+    include: ['react', 'react-dom', 'react-dom/client', 'react/jsx-runtime', 'react/jsx-dev-runtime', 'react-router-dom', '@supabase/supabase-js', 'lucide-react'],
+    force: true,
   },
   build: {
     target: ['es2015', 'edge88'],
@@ -67,7 +71,7 @@ export default defineConfig({
   },
   server: {
     headers: {
-      'Cache-Control': 'public, max-age=31536000',
+      'Cache-Control': 'no-store',
       'X-Content-Type-Options': 'nosniff'
     }
   }
