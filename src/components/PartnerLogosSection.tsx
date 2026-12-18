@@ -16,7 +16,7 @@ interface Partner {
 const partners: Partner[] = [
   {
     name: 'NEXT AI',
-    logo: 'https://i0.wp.com/www.nextcanada.com/wp-content/uploads/2020/01/Next-AI.png?resize=300%2C254&ssl=1',
+    logo: '/next-ai-logo.svg',
     description: 'NEXT Canada’s accelerator for AI-enabled startups',
     fullName: 'NEXT AI — A NEXT Canada Program',
     scale: 1.0
@@ -49,13 +49,6 @@ const partners: Partner[] = [
     fullName: 'ventureLAB Innovation Hub',
     scale: 1.4,
     className: 'scale-140'
-  },
-  {
-    name: 'MongoDB',
-    logo: '/kuyjf3vea2hg34taa-horizontal_default_slate_blue.svg',
-    description: 'Modern database for developers',
-    fullName: 'MongoDB for Startups Program',
-    scale: 1.0
   },
   {
     name: 'Google for Startups',

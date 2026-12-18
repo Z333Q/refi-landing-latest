@@ -13,16 +13,16 @@
 ## Visual design & UX direction
 
 - Dismissible/promotional top banner component exists; dated banners should be removed promptly once expired.
-- A headline badge pattern is used for recognitions (e.g. “Named among Canada’s Top 100 AI Startups · 2026” placed subtly above the main headline) — preferred over reintroducing event banners.
-- Trusted Partners section uses matching partner cards with logos; new partner logos must follow existing card styling.
+- Headline badge pattern is used for recognitions (e.g. "Named among Canada's Top 100 AI Startups · 2026") subtly above the main headline — preferred over event banners.
+- Trusted Partners section uses matching partner cards with logos: recreated wordmark logos (styled to fit light card backgrounds) are preferred over raw promotional images/screenshots; non-fitting logos (e.g. generic stock imagery) should be replaced.
 - Team profiles include photo, role, and personal links; removals must cover all these surfaces plus SEO listings.
 
 ## Decisions, constraints & rationale
 
-- Dec 18: “Meet ReFi at ALL IN 2026” banner removed as expired.
+- Dec 18: "Meet ReFi at ALL IN 2026" banner removed as expired.
 - Daniel Oosthuyzen scrubbed site-wide (profile, photo, role, links, search listing, nav); founding team section removed from landing page entirely; final state verified.
-- Canada’s Top 100 AI Startups (2026) recognition presented as a subtle headline badge rather than a banner.
-- NEXT AI added to Trusted Partners with its official logo, styled to match existing cards.
+- Canada's Top 100 AI Startups (2026) recognition presented as a subtle headline badge rather than a banner.
+- MongoDB removed from Trusted Partners; NEXT AI entry replaced with a clean wordmark (dark "NEXT", blue "AI") matching existing card styling, after the initial image did not fit the rest.
 
 ## Open questions & assumptions
 
@@ -30,3 +30,4 @@
 - Unverified whether external/backlinks or cached search results still surface Daniel; may need monitoring.
 - Whether future dated banners should auto-expire rather than requiring manual removal.
 - Partner logo sourcing assumes official assets are available; confirm usage rights if new partners are added.
+- Confirm whether MongoDB should return later with a proper logo or stay removed.
