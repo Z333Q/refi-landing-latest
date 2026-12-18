@@ -72,6 +72,10 @@ const HeroSection: React.FC = () => {
               Non-Custodial AI Trading
             </motion.div>
 
+            <p className="mb-6 rounded-full border border-mint/25 bg-charcoal/80 px-4 py-2 text-sm leading-relaxed text-gray-200">
+              Named among Canada’s <span className="font-semibold text-mint">Top 100 AI Startups</span> · 2026
+            </p>
+
             <motion.h1
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}

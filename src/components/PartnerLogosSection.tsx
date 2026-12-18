@@ -15,6 +15,13 @@ interface Partner {
 
 const partners: Partner[] = [
   {
+    name: 'NEXT AI',
+    logo: 'https://i0.wp.com/www.nextcanada.com/wp-content/uploads/2020/01/Next-AI.png?resize=300%2C254&ssl=1',
+    description: 'NEXT Canada’s accelerator for AI-enabled startups',
+    fullName: 'NEXT AI — A NEXT Canada Program',
+    scale: 1.0
+  },
+  {
     name: 'Edmonton Unlimited',
     logo: '/Edmonton-Unlimited-Logo.webp',
     description: 'Edmonton\'s economic development corporation',
